@@ -1,7 +1,7 @@
 {
-  "code": 5,
-  "name": "0.4.1",
-  "file": "pipadoo-0.4.1.apk",
-  "sha256": "d82420de8a9bc55fc70409dffe6a38d2665716e53f821f13f3577b55ab8b1bdf",
-  "notes": "New: learn spoken English and maths with eight games and pictures."
+  "code": 6,
+  "name": "0.5",
+  "file": "pipadoo-0.5.apk",
+  "sha256": "df48ea71b2a1062ba248de269358d94a754555185d344c4baa4954168452452f",
+  "notes": "New: easy level for age 4 to 5, more maths, calm games and a Back button on top."
 }
