@@ -1,7 +1,7 @@
 {
-  "code": 6,
-  "name": "0.5",
-  "file": "pipadoo-0.5.apk",
-  "sha256": "df48ea71b2a1062ba248de269358d94a754555185d344c4baa4954168452452f",
-  "notes": "New: easy level for age 4 to 5, more maths, calm games and a Back button on top."
+  "code": 7,
+  "name": "0.6",
+  "file": "pipadoo-0.6.apk",
+  "sha256": "38ed8cbe15063ac2e8f3f5e163a94a699b45b2915247ee8182fb6f952da96e9c",
+  "notes": "New: Back button fixed, and three animal games."
 }
