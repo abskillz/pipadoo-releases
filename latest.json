@@ -1,7 +1,7 @@
 {
-  "code": 8,
-  "name": "0.7",
-  "file": "pipadoo-0.7.apk",
-  "sha256": "8238cf9f6b19848554d52066a5da981cd9630491b67dc40258994c3af1f8bd74",
-  "notes": "The animal games are now in real 3D. Animals walk, eat, blink and sleep, and you can take real photos of them."
+  "code": 9,
+  "name": "0.8",
+  "file": "pipadoo-0.8.apk",
+  "sha256": "974949207e453f87d690bfe29cc558ef3c183d22f5041bc2375e649c89993b2b",
+  "notes": "Fixed: animals no longer spin their necks. They now walk, look and eat like real animals. New leafy trees and grass, and Slow Fish is a real 3D pond."
 }
