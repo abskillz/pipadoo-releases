@@ -1,7 +1,7 @@
 {
-  "code": 7,
-  "name": "0.6",
-  "file": "pipadoo-0.6.apk",
-  "sha256": "38ed8cbe15063ac2e8f3f5e163a94a699b45b2915247ee8182fb6f952da96e9c",
-  "notes": "New: Back button fixed, and three animal games."
+  "code": 8,
+  "name": "0.7",
+  "file": "pipadoo-0.7.apk",
+  "sha256": "8238cf9f6b19848554d52066a5da981cd9630491b67dc40258994c3af1f8bd74",
+  "notes": "The animal games are now in real 3D. Animals walk, eat, blink and sleep, and you can take real photos of them."
 }
