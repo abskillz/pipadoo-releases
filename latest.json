@@ -1,7 +1,7 @@
 {
-  "code": 11,
-  "name": "1.0",
-  "file": "pipadoo-1.0.apk",
-  "sha256": "ad669151123488aca69664cce1dbc0ab5f7090e33a571f0e92075a19c59b3138",
-  "notes": "Shops come alive, and every game has the night street look"
+  "code": 13,
+  "name": "1.2",
+  "file": "pipadoo-1.2.apk",
+  "sha256": "03dad58d379c5c7f5c8ed40255b368014c111a4163c1d27165ca77f2517cd77e",
+  "notes": "Three games with Uncle, and natural voices instead of the robot voice"
 }
