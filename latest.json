@@ -1,7 +1,7 @@
 {
-  "code": 9,
-  "name": "0.8",
-  "file": "pipadoo-0.8.apk",
-  "sha256": "974949207e453f87d690bfe29cc558ef3c183d22f5041bc2375e649c89993b2b",
-  "notes": "Fixed: animals no longer spin their necks. They now walk, look and eat like real animals. New leafy trees and grass, and Slow Fish is a real 3D pond."
+  "code": 10,
+  "name": "0.9",
+  "file": "pipadoo-0.9.apk",
+  "sha256": "26f2c7f4be6e0cc894ba7eaf395f1553e273b313acab5f466ab305ccfea7c8ac",
+  "notes": "New look: a rainy night street with six shops full of games. Only the games are left; the parent pages are gone. Hold the lock button for settings and updates."
 }
