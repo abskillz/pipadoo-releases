@@ -1,7 +1,7 @@
 {
-  "code": 10,
-  "name": "0.9",
-  "file": "pipadoo-0.9.apk",
-  "sha256": "26f2c7f4be6e0cc894ba7eaf395f1553e273b313acab5f466ab305ccfea7c8ac",
-  "notes": "New look: a rainy night street with six shops full of games. Only the games are left; the parent pages are gone. Hold the lock button for settings and updates."
+  "code": 11,
+  "name": "1.0",
+  "file": "pipadoo-1.0.apk",
+  "sha256": "ad669151123488aca69664cce1dbc0ab5f7090e33a571f0e92075a19c59b3138",
+  "notes": "Shops come alive, and every game has the night street look"
 }
